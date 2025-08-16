@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ParcelKeeper</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/parcel.js" defer></script>
+
+
+</head>
+<body>
+  <h1>ParcelKeeper - 荷物一覧</h1>
+
+  <section>
+    <h2>📦 登録フォーム</h2>
+    <form id="parcelForm">
+      <input type="text" id="name" placeholder="宛名" required>
+      <input type="text" id="sender" placeholder="差出人" required>
+      <input type="datetime-local" id="arrival_at" required>
+      <button type="submit">登録</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>📋 荷物一覧</h2>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>ID</th><th>宛名</th><th>差出人</th><th>到着</th><th>受取</th><th>ステータス</th><th>操作</th>
+        </tr>
+      </thead>
+      <tbody id="parcelTable"></tbody>
+    </table>
+  </section>
+</body>
+</html>
